@@ -1,4 +1,4 @@
-Welcome to the Underdark wiki!
+Welcome to the Veins of the Earth wiki!
 
 [[Game rules]]
 
