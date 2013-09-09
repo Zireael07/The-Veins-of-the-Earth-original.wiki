@@ -3,3 +3,5 @@ Welcome to the Underdark wiki!
 [[Game rules]]
 
 [[Design Document]]
+
+[Complete development log](http://zireael07.wordpress.com/english/underdark-roguelike-wip-development/)
