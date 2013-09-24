@@ -1,6 +1,6 @@
   Use arrow keys or mouse to move. Press shift + direction to run. The mouse wheel scrolls the log.
 
-    Click on a spell or skill in the hotbar to use it. Alternately, you can use the hotkeys (displayed on the bar). Use the mouse to target skills or ranged attacks.
+  Click on a spell or skill in the hotbar to use it. Alternately, you can use the hotkeys (displayed on the bar). Use the mouse to target skills or ranged attacks.
 
     Attack by bumping the enemies.
 
