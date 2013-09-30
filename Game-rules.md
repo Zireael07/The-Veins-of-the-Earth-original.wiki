@@ -1,4 +1,4 @@
-Note: You can find this info in the game, too.
+Note: You can find most of this info in the game, too.
 
 # Basics
 _HP_, or hitpoints, are your life meter. When it falls to 0 or lower, you're dead.
@@ -44,3 +44,8 @@ _LUC_ is short for Luck. It has no effects presently. In the future, it will inf
 [[Races]]
 
 [[Classes]]
+
+
+***
+
+[[Rules tweaks compared to bare reference]]
