@@ -2,14 +2,16 @@
 * added Luck stat
 * removed Initiative
 * no paladin class
-* half-elf gets +2 Cha
-* half-drow is a half-elf without +1 diplomacy and with darkvision 2
+* half-elf gets +2 Cha. Bard as favored class.
+* half-drow is a half-elf without +1 diplomacy and with darkvision 2. Cleric as favored class.
+* elf has Wizard as favored class.
 * saving throws take the better of two stats (Dex-Int; Con-Str; Wis-Cha)
 * added Intuition skill for item identification
 * favored classes add +2 hp per level; also, +1 attack (!=BAB), unless it's wizard; humans have no favored class
 * no XP penalty for multiclassing
 * folded Lightning Reflexes into Dodge; Great Fortitude into Toughness
 * Toughness adds +10% hp instead of a flat +3 bonus
+* added heal spells which heal a percentage of total hp
 
 
 ***
