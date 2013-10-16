@@ -2,6 +2,7 @@
 * added Luck stat
 * removed Initiative
 * no paladin class
+* cleric gets Lay on Hands at 1st level
 * half-elf gets +2 Cha. Bard as favored class.
 * half-drow is a half-elf without +1 diplomacy and with darkvision 2. Cleric as favored class.
 * elf has Wizard as favored class.
@@ -12,5 +13,5 @@
 * folded Lightning Reflexes into Dodge; Great Fortitude into Toughness
 * Toughness adds +10% hp instead of a flat +3 bonus
 * Magic Missile spell allows for Fort save for half damage
-* added heal spells which heal a percentage of total hp
+* added heal spells which heal a percentage of total hp (as opposed to traditional cure spells)
 * all casters gain spells at the same fixed rate - a new spell level every 3rd level
