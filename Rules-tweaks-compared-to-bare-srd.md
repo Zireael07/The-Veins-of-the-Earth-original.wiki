@@ -5,7 +5,7 @@
 * cleric gets Lay on Hands at 1st level
 * half-elf gets +2 Cha. Bard as favored class.
 * half-drow is a half-elf without +1 diplomacy and with darkvision 2. Cleric as favored class.
-* elf has Wizard as favored class.
+* elf has Ranger as favored class.
 * saving throws take the better of two stats (Dex-Int; Con-Str; Wis-Cha)
 * added Intuition skill for item identification
 * favored classes add +2 hp per level; also, +1 attack (!=BAB), unless it's wizard; humans have no favored class
