@@ -3,6 +3,10 @@
 * removed Initiative
 * no paladin class
 * cleric gets Lay on Hands at 1st level
+* druid has Spellcraft as a class skill
+* fighter has Intimidate as a class skill
+* sorcerer has Sense Motive and Diplomacy as class skills
+* bard, cleric, druid, rogue, ranger, sorcerer, wizard, warlock get Intuition as a class skill 
 * half-elf gets +2 Cha. Bard as favored class.
 * half-drow is a half-elf without +1 diplomacy and with darkvision 2. Cleric as favored class.
 * elf has Ranger as favored class.
