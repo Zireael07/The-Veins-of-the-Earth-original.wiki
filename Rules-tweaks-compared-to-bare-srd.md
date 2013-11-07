@@ -3,6 +3,7 @@
 * removed Initiative
 * no paladin class
 * cleric gets Lay on Hands at 1st level
+* Handle Animal skill is based on Wis; Concentration skill is based on Int
 * druid has Spellcraft as a class skill
 * fighter has Intimidate as a class skill
 * sorcerer has Sense Motive and Diplomacy as class skills
