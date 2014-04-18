@@ -1,0 +1,4 @@
+* no coverage or weapon speed bonus
+* no Initiative in any form or shape
+* no attack bonuses/penalties for range or stealth
+* same BAB for melee and ranged
