@@ -4,6 +4,8 @@ Note: You can find most of this info in the game, too.
 
 [[Rules tweaks compared to bare SRD]]
 
+[[Rules tweaks compared to Incursion]]
+
 # Basics
 _HP_, or hitpoints, are your life meter. When it falls to 0 or lower, you're dead.
 
