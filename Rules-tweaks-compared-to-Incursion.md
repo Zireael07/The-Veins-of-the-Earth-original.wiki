@@ -4,3 +4,5 @@
 * no attack bonuses/penalties for range or stealth
 * same BAB for melee and ranged
 * no tanglefoot bags
+* max skill ranks work as per SRD
+* cross-class skills are present
