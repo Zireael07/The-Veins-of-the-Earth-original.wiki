@@ -6,3 +6,4 @@
 * no tanglefoot bags
 * max skill ranks work as per SRD
 * cross-class skills are present
+* only one favored class for a race
