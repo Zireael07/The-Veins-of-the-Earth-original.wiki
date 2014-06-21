@@ -6,6 +6,8 @@
 * removed Initiative
 * saving throws take the better of two stats (Dex-Int; Con-Str; Wis-Cha)
 * added Intuition skill for item identification
+* added a divine spontaneous spellcaster (an equivalent to a sorcerer)
+* XP can be gained in other ways than killing monsters
 
 ### Class and race changes
 
@@ -31,4 +33,3 @@
 * Magic Missile spell allows for Fort save for half damage
 * added heal spells which heal a percentage of total hp (as opposed to traditional cure spells)
 * all casters gain spells at the same fixed rate - a new spell level every 3rd level
-* XP can be gained in other ways than killing monsters
