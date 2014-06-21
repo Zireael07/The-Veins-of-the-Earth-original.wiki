@@ -1,4 +1,4 @@
-# General changes
+## General changes
 
 * point buy is changed because SRD does not allow replicating it faithfully. We start from 10. The costs are changed, too.
 * nerfed darkvision significantly; also, it doesn't stack with light (radius 3 light + darkvision 2 does not equal vision range 5, only 3)
@@ -7,7 +7,7 @@
 * saving throws take the better of two stats (Dex-Int; Con-Str; Wis-Cha)
 * added Intuition skill for item identification
 
-# Class and race changes
+## Class and race changes
 
 * cleric gets Lay on Hands at 1st level
 * fighter gets Summon Mount at 1st level
