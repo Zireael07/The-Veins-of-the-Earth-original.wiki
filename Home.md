@@ -1,7 +1,4 @@
-Welcome to the Veins of the Earth wiki!
+This wiki is now deprecated. 
 
-[[Game rules]]
 
-[[Controls]]
-
-[[Design Document]]
+See [Veins of the Earth wiki](veins-of-the-earth.wikidot.com) instead.
